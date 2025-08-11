@@ -2,11 +2,14 @@ Hi there! <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animate
 
 I'm [**Haneesha**](https://haneesha2018.github.io/eportfolio), a software engineer who loves using AI and data to solve real-world problems. 
 
-💻 I’ve worked on everything from AI chatbots to interactive data visualizations, and I enjoy finding creative ways to make technology useful and impactful.
+💻 I’ve worked on everything from AI chatbots to building apps to automate processes, and I enjoy finding creative ways to make technology useful and impactful.
 
 Outside of work, I’m usually:
+
 🌍 Learning Spanish and French on Duolingo
+
 🍳 Trying out new recipes in the kitchen
+
 💪 Staying active — I especially enjoy running
 
 These hobbies help me stay curious, energized, and inspired in my tech work. I’m always open to chatting about new ideas, building cool projects, or exploring what’s next in AI and software engineering.
