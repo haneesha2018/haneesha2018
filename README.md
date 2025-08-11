@@ -1,20 +1,15 @@
 Hi there! <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Waving Hand" width="28" height="28" />
 
-I'm [**Haneesha**](https://haneesha2018.github.io/eportfolio), a software engineer passionate about leveraging AI and data-driven solutions to solve complex problems. 
+I'm [**Haneesha**](https://haneesha2018.github.io/eportfolio), a software engineer who loves using AI and data to solve real-world problems. 
 
-💻 From developing AI chatbots to creating interactive data visualizations, I thrive on using cutting-edge technologies to drive innovation and enhance decision-making processes.
+💻 I’ve worked on everything from AI chatbots to interactive data visualizations, and I enjoy finding creative ways to make technology useful and impactful.
 
-When I'm not coding, you can find me:
+Outside of work, I’m usually:
+🌍 Learning Spanish and French on Duolingo
+🍳 Trying out new recipes in the kitchen
+💪 Staying active — I especially enjoy running
 
-🌍 Learning new languages on Duolingo, currently learning Spanish and French
-
-🍳 Experimenting with new recipes in the kitchen
-
-💪 Working out to stay active, I love running
-
-These activities help me maintain a balanced lifestyle and fuel my creativity, complementing my passion for technology,  innovation and a love for continuous learning
-
-I'm always eager to explore new technologies and methodologies in software engineering and AI. Feel free to reach out if you want to discuss innovative projects, collaborate on cutting-edge solutions, or exchange ideas about the latest in tech.
+These hobbies help me stay curious, energized, and inspired in my tech work. I’m always open to chatting about new ideas, building cool projects, or exploring what’s next in AI and software engineering.
 
 Let's connect! 🌟
 
