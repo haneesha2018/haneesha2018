@@ -1,21 +1,19 @@
-Hi there! <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Waving Hand" width="28" height="28" />
+### Hi, I'm Haneesha 👋
 
-I'm [**Haneesha**](https://haneesha2018.github.io/eportfolio), a software engineer who loves using AI and data to solve real-world problems. 
+I'm an AI engineer. I build the tools that let AI agents do real work, and the guardrails that make people comfortable letting them.
 
-💻 I’ve worked on everything from AI chatbots to building apps to automate processes, and I enjoy finding creative ways to make technology useful and impactful.
+At NASPA, a nonprofit for student affairs professionals in higher education, that looks like:
 
-Outside of work, I’m usually:
+- **An MCP server for conference admins.** They handle catering and A/V requests by asking Claude, instead of waiting for me to build another endpoint.
+- **Per-user sign-in for agent tools.** Every action an agent takes traces back to the person who asked for it.
+- **A Claude plugin that sets up conference calls for programs.** The LLM makes the judgment calls, plain scripts do the clicking, and a person approves every save.
 
-🌍 Learning Spanish and French on Duolingo
+That work is private, so the write-ups are on my [portfolio](https://haneesha2018.github.io/eportfolio/).
 
-🍳 Trying out new recipes in the kitchen
+I started out on backend and integrations, so I build agents like any other production service: tested, logged, and quiet when it's working.
 
-💪 Staying active — I especially enjoy running
+Outside work, I'm usually learning Spanish and French, trying a new recipe, or out for a run.
 
-These hobbies help me stay curious, energized, and inspired in my tech work. I’m always open to chatting about new ideas, building cool projects, or exploring what’s next in AI and software engineering.
+I'm finishing an MS in AI (Aug 2027) and open to AI Engineer roles.
 
-Let's connect! 🌟
-
-<a href="https://www.linkedin.com/in/haneesha-dushara/" target="_blank">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230E76A8.svg?style=for-the-badge&logo=LinkedIn&logoColor=white" />
-</a>
+[Portfolio](https://haneesha2018.github.io/eportfolio/) · [LinkedIn](https://www.linkedin.com/in/haneesha-dushara/)
