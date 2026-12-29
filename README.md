@@ -12,7 +12,7 @@ That work is private, so the write-ups are on my [portfolio](https://haneesha201
 
 I started out on backend and integrations, so I build agents like any other production service: tested, logged, and quiet when it's working.
 
-Outside work, I'm usually learning Spanish and French, trying a new recipe, or out for a run.
+Outside work, I'm usually learning Spanish, trying a new recipe, lost in a good novel, or out for a workout.
 
 I'm finishing an MS in AI (Aug 2027) and open to AI Engineer roles.
 
